@@ -104,8 +104,8 @@ To get a local copy up and running, follow these simple steps.
 
 1.  **Clone the repository:**
     ```sh
-    git clone <your-repo-url>
-    cd <project-folder>
+    git clone https://github.com/Shivrastogi004/EcoSight.git
+    cd EcoSight
     ```
 
 2.  **Install dependencies:**
